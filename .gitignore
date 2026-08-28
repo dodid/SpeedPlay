@@ -1,0 +1,10 @@
+.DS_Store
+
+# Xcode-generated intermediates and local build products.
+packages/safari/DerivedData/
+packages/progress-test/safari/DerivedData/
+packages/**/xcuserdata/
+*.xcuserstate
+
+# Captured requests can contain cookies, JWTs, and session identifiers.
+supporting/

@@ -1,0 +1,633 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D4641D6030415161002D80A7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4641D5F30415161002D80A7 /* AppDelegate.swift */; };
+		D4641D6430415161002D80A7 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = D4641D6230415161002D80A7 /* Main.html */; };
+		D4641D6630415161002D80A7 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = D4641D6530415161002D80A7 /* Icon.png */; };
+		D4641D6830415161002D80A7 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = D4641D6730415161002D80A7 /* Style.css */; };
+		D4641D6A30415161002D80A7 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = D4641D6930415161002D80A7 /* Script.js */; };
+		D4641D6C30415161002D80A7 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4641D6B30415161002D80A7 /* ViewController.swift */; };
+		D4641D6F30415161002D80A7 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D4641D6D30415161002D80A7 /* Main.storyboard */; };
+		D4641D7130415162002D80A7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D4641D7030415162002D80A7 /* Assets.xcassets */; };
+		D4641D7830415162002D80A7 /* SpeedPlay Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D4641D7730415162002D80A7 /* SpeedPlay Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D4641D7D30415162002D80A7 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4641D7C30415162002D80A7 /* SafariWebExtensionHandler.swift */; };
+		D4641D9130415162002D80A7 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = D4641D8930415162002D80A7 /* popup.js */; };
+		D4641D9230415162002D80A7 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = D4641D8A30415162002D80A7 /* background.js */; };
+		D4641D9330415162002D80A7 /* progress-checkpoint.js in Resources */ = {isa = PBXBuildFile; fileRef = D4641D8B30415162002D80A7 /* progress-checkpoint.js */; };
+		D4641D9430415162002D80A7 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = D4641D8C30415162002D80A7 /* popup.html */; };
+		D4641D9530415162002D80A7 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = D4641D8D30415162002D80A7 /* icons */; };
+		D4641D9630415162002D80A7 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = D4641D8E30415162002D80A7 /* manifest.json */; };
+		D4641D9730415162002D80A7 /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = D4641D8F30415162002D80A7 /* popup.css */; };
+		D4641D9830415162002D80A7 /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = D4641D9030415162002D80A7 /* content.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D4641D7930415162002D80A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D4641D5430415161002D80A7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D4641D7630415162002D80A7;
+			remoteInfo = "SpeedPlay Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D4641D8430415162002D80A7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D4641D7830415162002D80A7 /* SpeedPlay Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D4641D5C30415161002D80A7 /* SpeedPlay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SpeedPlay.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4641D5F30415161002D80A7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D4641D6330415161002D80A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		D4641D6530415161002D80A7 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		D4641D6730415161002D80A7 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		D4641D6930415161002D80A7 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		D4641D6B30415161002D80A7 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		D4641D6E30415161002D80A7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D4641D7030415162002D80A7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D4641D7230415162002D80A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D4641D7730415162002D80A7 /* SpeedPlay Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "SpeedPlay Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4641D7C30415162002D80A7 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		D4641D7E30415162002D80A7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D4641D8930415162002D80A7 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = Resources/popup.js; sourceTree = "<group>"; };
+		D4641D8A30415162002D80A7 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
+		D4641D8B30415162002D80A7 /* progress-checkpoint.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = "progress-checkpoint.js"; path = "Resources/progress-checkpoint.js"; sourceTree = "<group>"; };
+		D4641D8C30415162002D80A7 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = Resources/popup.html; sourceTree = "<group>"; };
+		D4641D8D30415162002D80A7 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = Resources/icons; sourceTree = "<group>"; };
+		D4641D8E30415162002D80A7 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		D4641D8F30415162002D80A7 /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = popup.css; path = Resources/popup.css; sourceTree = "<group>"; };
+		D4641D9030415162002D80A7 /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = Resources/content.js; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D4641D5930415161002D80A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4641D7430415162002D80A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D4641D5330415161002D80A7 = {
+			isa = PBXGroup;
+			children = (
+				D4641D5E30415161002D80A7 /* SpeedPlay */,
+				D4641D7B30415162002D80A7 /* SpeedPlay Extension */,
+				D4641D5D30415161002D80A7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D4641D5D30415161002D80A7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D4641D5C30415161002D80A7 /* SpeedPlay.app */,
+				D4641D7730415162002D80A7 /* SpeedPlay Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D4641D5E30415161002D80A7 /* SpeedPlay */ = {
+			isa = PBXGroup;
+			children = (
+				D4641D5F30415161002D80A7 /* AppDelegate.swift */,
+				D4641D6B30415161002D80A7 /* ViewController.swift */,
+				D4641D6D30415161002D80A7 /* Main.storyboard */,
+				D4641D7030415162002D80A7 /* Assets.xcassets */,
+				D4641D7230415162002D80A7 /* Info.plist */,
+				D4641D6130415161002D80A7 /* Resources */,
+			);
+			path = "SpeedPlay";
+			sourceTree = "<group>";
+		};
+		D4641D6130415161002D80A7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D4641D6230415161002D80A7 /* Main.html */,
+				D4641D6530415161002D80A7 /* Icon.png */,
+				D4641D6730415161002D80A7 /* Style.css */,
+				D4641D6930415161002D80A7 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D4641D7B30415162002D80A7 /* SpeedPlay Extension */ = {
+			isa = PBXGroup;
+			children = (
+				D4641D8830415162002D80A7 /* Resources */,
+				D4641D7C30415162002D80A7 /* SafariWebExtensionHandler.swift */,
+				D4641D7E30415162002D80A7 /* Info.plist */,
+			);
+			path = "SpeedPlay Extension";
+			sourceTree = "<group>";
+		};
+		D4641D8830415162002D80A7 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D4641D8930415162002D80A7 /* popup.js */,
+				D4641D8A30415162002D80A7 /* background.js */,
+				D4641D8B30415162002D80A7 /* progress-checkpoint.js */,
+				D4641D8C30415162002D80A7 /* popup.html */,
+				D4641D8D30415162002D80A7 /* icons */,
+				D4641D8E30415162002D80A7 /* manifest.json */,
+				D4641D8F30415162002D80A7 /* popup.css */,
+				D4641D9030415162002D80A7 /* content.js */,
+			);
+			name = Resources;
+			path = "SpeedPlay Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D4641D5B30415161002D80A7 /* SpeedPlay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4641D8530415162002D80A7 /* Build configuration list for PBXNativeTarget "SpeedPlay" */;
+			buildPhases = (
+				D4641D5830415161002D80A7 /* Sources */,
+				D4641D5930415161002D80A7 /* Frameworks */,
+				D4641D5A30415161002D80A7 /* Resources */,
+				D4641D8430415162002D80A7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D4641D7A30415162002D80A7 /* PBXTargetDependency */,
+			);
+			name = "SpeedPlay";
+			packageProductDependencies = (
+			);
+			productName = "SpeedPlay";
+			productReference = D4641D5C30415161002D80A7 /* SpeedPlay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D4641D7630415162002D80A7 /* SpeedPlay Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4641D8130415162002D80A7 /* Build configuration list for PBXNativeTarget "SpeedPlay Extension" */;
+			buildPhases = (
+				D4641D7330415162002D80A7 /* Sources */,
+				D4641D7430415162002D80A7 /* Frameworks */,
+				D4641D7530415162002D80A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "SpeedPlay Extension";
+			packageProductDependencies = (
+			);
+			productName = "SpeedPlay Extension";
+			productReference = D4641D7730415162002D80A7 /* SpeedPlay Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D4641D5430415161002D80A7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					D4641D5B30415161002D80A7 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					D4641D7630415162002D80A7 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = D4641D5730415161002D80A7 /* Build configuration list for PBXProject "SpeedPlay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D4641D5330415161002D80A7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D4641D5D30415161002D80A7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D4641D5B30415161002D80A7 /* SpeedPlay */,
+				D4641D7630415162002D80A7 /* SpeedPlay Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D4641D5A30415161002D80A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4641D6630415161002D80A7 /* Icon.png in Resources */,
+				D4641D6F30415161002D80A7 /* Main.storyboard in Resources */,
+				D4641D6A30415161002D80A7 /* Script.js in Resources */,
+				D4641D6430415161002D80A7 /* Main.html in Resources */,
+				D4641D7130415162002D80A7 /* Assets.xcassets in Resources */,
+				D4641D6830415161002D80A7 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4641D7530415162002D80A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4641D9830415162002D80A7 /* content.js in Resources */,
+				D4641D9230415162002D80A7 /* background.js in Resources */,
+				D4641D9730415162002D80A7 /* popup.css in Resources */,
+				D4641D9430415162002D80A7 /* popup.html in Resources */,
+				D4641D9130415162002D80A7 /* popup.js in Resources */,
+				D4641D9530415162002D80A7 /* icons in Resources */,
+				D4641D9630415162002D80A7 /* manifest.json in Resources */,
+				D4641D9330415162002D80A7 /* progress-checkpoint.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D4641D5830415161002D80A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4641D6C30415161002D80A7 /* ViewController.swift in Sources */,
+				D4641D6030415161002D80A7 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4641D7330415162002D80A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4641D7D30415162002D80A7 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D4641D7A30415162002D80A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D4641D7630415162002D80A7 /* SpeedPlay Extension */;
+			targetProxy = D4641D7930415162002D80A7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D4641D6230415161002D80A7 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4641D6330415161002D80A7 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		D4641D6D30415161002D80A7 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4641D6E30415161002D80A7 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D4641D7F30415162002D80A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D4641D8030415162002D80A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D4641D8230415162002D80A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7CD3VWWGM3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SpeedPlay Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SpeedPlay Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 2.2.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ww.SpeedPlay.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D4641D8330415162002D80A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7CD3VWWGM3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SpeedPlay Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SpeedPlay Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 2.2.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ww.SpeedPlay.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D4641D8630415162002D80A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7CD3VWWGM3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SpeedPlay/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SpeedPlay";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 2.2.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ww.SpeedPlay;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D4641D8730415162002D80A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7CD3VWWGM3;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "SpeedPlay/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "SpeedPlay";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 11.0;
+				MARKETING_VERSION = 2.2.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ww.SpeedPlay;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D4641D5730415161002D80A7 /* Build configuration list for PBXProject "SpeedPlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4641D7F30415162002D80A7 /* Debug */,
+				D4641D8030415162002D80A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4641D8130415162002D80A7 /* Build configuration list for PBXNativeTarget "SpeedPlay Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4641D8230415162002D80A7 /* Debug */,
+				D4641D8330415162002D80A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4641D8530415162002D80A7 /* Build configuration list for PBXNativeTarget "SpeedPlay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4641D8630415162002D80A7 /* Debug */,
+				D4641D8730415162002D80A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D4641D5430415161002D80A7 /* Project object */;
+}

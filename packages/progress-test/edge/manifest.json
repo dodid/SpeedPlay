@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "MOOC Progress Reporter Test",
+  "version": "0.3.0",
+  "description": "Diagnostic extension that flushes MOOC video progress every two seconds.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://course.zju.edu.cn/*",
+        "https://courses.zju.edu.cn/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
